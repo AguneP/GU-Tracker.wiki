@@ -6,8 +6,9 @@ O GU Tracker é um software para mapeamento da progressão do jogador, e armazen
 
 Esse é um projeto feito pelo grupo NHP.
 
-* Nicollas Escobar Mosca
-* Henrique Paoletti Rodrigues
-* Pedro Agune e Rodrigues
-
+| Nome                        | TIA      |
+| :-------------------------- | -------: |
+| Henrique Paoletti Rodrigues | 31910289 |
+| Nicollas Escobar Mosca      | 31969968 |
+| Pedro Agune e Rodrigues     | 31926002 |
 
