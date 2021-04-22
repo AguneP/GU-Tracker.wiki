@@ -36,3 +36,7 @@ Ordem de prioridade:
 ## Issues
 
 Cada issue (requisito) tem uma estória de usuário, explicando como seria o seu uso dentro do software.
+
+## Diagrama de Classes
+
+![GU_Tracker_1-entrega_Classes](https://user-images.githubusercontent.com/47366164/115743867-6fa5df80-a368-11eb-8fb8-3a3584162403.jpg)
